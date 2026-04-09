@@ -13,10 +13,10 @@
 // =============================================================================
 
 const PARAGRAPHS = [
-  { id: 'A', label: 'Para A', dataUrl: '/Part A/data.js' },
-  { id: 'B', label: 'Para B', dataUrl: '/Part B/data.js' },
-  { id: 'C', label: 'Para C', dataUrl: '/Part C/data.js' },
-  { id: 'D', label: 'Para D', dataUrl: '/Part D/data.js' },
-  { id: 'E', label: 'Para E', dataUrl: '/Part E/data.js' },
+  { id: 'A', label: 'Para A', dataUrl: 'Part A/data.js' },
+  { id: 'B', label: 'Para B', dataUrl: 'Part B/data.js' },
+  { id: 'C', label: 'Para C', dataUrl: 'Part C/data.js' },
+  { id: 'D', label: 'Para D', dataUrl: 'Part D/data.js' },
+  { id: 'E', label: 'Para E', dataUrl: 'Part E/data.js' },
   { id: 'actual-test', label: '📋 Actual Test', special: true },
 ];
